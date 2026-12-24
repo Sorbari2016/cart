@@ -1,27 +1,16 @@
-# Shopping Cart
+# React + Vite
 
-## Description
-Shopping cart a small e-commerce app that simply allow users to browse products, determine prodouct specifications they want, & add products to cart.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Features: 
-- Homepage with products, promo items, product categories, etc.
-- Shop page that contains products & product categories.
-- Cart page that shows the item(s) added to the cart.
+Currently, two official plugins are available:
 
-## Tech Stack: 
-- JSX
-- HTML
-- CSS
-- JavaScript
-- React JS
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## App view
-### Homepage
-### Shop page
-### Cart page
+## React Compiler
 
-## App
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Future Refactor | Improvements
+## Expanding the ESLint configuration
 
-##
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
