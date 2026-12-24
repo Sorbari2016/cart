@@ -1,5 +1,11 @@
+import Header from "./components/Header";
+
 function App() {
-  return <h1>This is the App!</h1>;
+  return (
+    <div className="layout">
+      <Header />
+    </div>
+  );
 }
 
 export default App;
