@@ -77,6 +77,7 @@ const Header = () => {
               aria-label="Shopping Cart"
             >
               <img src={shoppintCart} alt="shopping cart icon" />
+              <span className="total-cart-items"></span>
               Cart
             </Link>
           </li>
